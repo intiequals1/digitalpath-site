@@ -1,5 +1,16 @@
 # Änderungsprotokoll
 
+## 2026-12-17 – Journeys direkt auf Gumroad kaufen, Termin über TERMINO
+
+### Was geändert wurde
+
+- `index.html`: Alle sieben Journeys haben statt „Anfrage senden“ den Button „Auf Gumroad kaufen“ (Produktseite im Gumroad-Shop aladen.at) und das Schild „Direkt buchbar“ statt „Gumroad-Kaufbutton auf Anfrage“.
+- `index.html`, Preishinweis: Statt Anfrage, Prüfung und Kaufbutton beschreibt er den Ablauf in drei Schritten: kaufen und im Checkout freiwillig Wunschtermine und Vorhaben eintragen; Termin auf TERMINO wählen, freigegeben jeweils eine Woche im Voraus, oder einen Vorschlag schicken; Bestätigung per E-Mail.
+
+### Warum
+
+- Der Betreiber hat festgelegt, dass Journeys direkt gekauft werden und der Termin danach über TERMINO vereinbart wird. coolwebtoday.org und die Gumroad-Produktseiten beschreiben denselben Ablauf.
+
 ## 2026-12-17 – Alle Journeys anfragbar, Hinweis zum Ideen-Steckbrief
 
 ### Was geändert wurde
