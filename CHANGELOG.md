@@ -1,5 +1,10 @@
 # Änderungsprotokoll
 
+## 2026-12-17 – Kauf anfragen und Ablauf in fünf Schritten
+
+- `index.html`: Button „Kauf anfragen“ und E-Mail-Betreff „Kaufanfrage: …“ wie auf coolwebtoday.org. Unter dem Preishinweis stehen die fünf Schritte Kauf anfragen, Angebot, Annahme mit Vertragsbestätigung, Termin, Rechnung; dazu der Hinweis auf AGB und Widerrufsbelehrung von coolwebtoday.org.
+- Warum: Beide Seiten beschreiben denselben Ablauf mit denselben Worten, passend zu AGB Punkt 2 und 4.
+
 ## 2026-12-17 – Direktkauf vorübergehend gesperrt, unverbindliche Anfrage
 
 ### Was geändert wurde
