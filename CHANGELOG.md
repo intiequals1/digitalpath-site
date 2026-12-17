@@ -1,5 +1,16 @@
 # Änderungsprotokoll
 
+## 2026-12-17 – Direktkauf vorübergehend gesperrt, unverbindliche Anfrage
+
+### Was geändert wurde
+
+- `index.html`: Alle sieben Journeys haben statt „Auf Gumroad kaufen“ den Button „Unverbindlich anfragen“ (E-Mail) und das Schild „Unverbindliche Anfrage“. Der Preishinweis sagt, dass die Mindestpreise der Orientierung dienen, der verbindliche Gesamtpreis vor einem Vertragsabschluss mitgeteilt wird und der Direktkauf vorübergehend nicht freigegeben ist. Er verweist auf AGB und Widerrufsbelehrung von coolwebtoday.org. Der vorherige Eintrag (Direktkauf über Gumroad) ist damit überholt.
+
+### Warum
+
+- Auf coolwebtoday.org hat der Betreiber am 17.12.2026 den Direktkauf gesperrt, bis Leistungsformat bei Gumroad, Vertragsrolle, Endpreis und Rücktrittsfunktion geklärt sind. digitalpath.at folgt dem, damit beide Seiten dasselbe sagen.
+- Gumroad schließt laut seiner Hilfe Dienstleistungen vor Ort und länger dauernde Dienstleistungsverträge aus (https://gumroad.com/help/article/70-can-i-sell-services). Seit 1. Oktober 2026 verlangt § 13a FAGG für online geschlossene Verbraucherverträge eine Rücktrittsfunktion „Vertrag widerrufen“; Verträge, die nur per E-Mail geschlossen werden, sind davon nicht erfasst (WKO, „Der Widerrufsbutton im Webshop“, https://www.wko.at/internetrecht/e-commerce-widerrufsbutton-webshop). Im Gumroad-Checkout kommen für Käufe aus Österreich 20 % Umsatzsteuer zum angezeigten Preis dazu.
+
 ## 2026-12-17 – Journeys direkt auf Gumroad kaufen, Termin über TERMINO
 
 ### Was geändert wurde
