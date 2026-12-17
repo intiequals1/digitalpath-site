@@ -1,5 +1,17 @@
 # Änderungsprotokoll
 
+## 2026-12-17 – Alle Journeys anfragbar, Hinweis zum Ideen-Steckbrief
+
+### Was geändert wurde
+
+- `index.html`: „Wissen zur Idee ordnen“ (105 €), „Einen klickbaren Prototyp bauen und testen“ (205 €) und „Die eigene Arbeit mitgestalten“ (155 €) stehen nicht mehr als „In Vorbereitung“ und „Noch nicht kaufbar“, sondern mit Mindestpreis pro Person, Status „Gumroad-Kaufbutton auf Anfrage“ und Button „Anfrage senden“ wie die übrigen Journeys.
+- `index.html`: Bei „Eine Idee klären“ steht, dass der Ideen-Steckbrief auf coolwebtoday.org kostenlos selbst ausgefüllt werden kann und was die Journey darüber hinaus bietet.
+
+### Warum
+
+- Die drei Journeys waren im Gumroad-Shop aladen.at und auf coolwebtoday.org bereits buchbar, hier aber als „noch nicht kaufbar“ markiert. Der Betreiber hat festgelegt, dass alle Journeys über Gumroad buchbar sind und überall die Mindestpreise von aladen.at gelten.
+- Der Ideen-Steckbrief führt kostenlos zum selben Ergebnis, das „Eine Idee klären“ verspricht. Der Hinweis macht den Unterschied sichtbar: die gemeinsame Prüfung der Annahmen und die Schärfung des ersten Schritts.
+
 ## 2026-11-16 – Hinweis „im Aufbau“
 
 ### Was geändert wurde
