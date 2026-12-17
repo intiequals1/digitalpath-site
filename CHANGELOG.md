@@ -1,5 +1,44 @@
 # Änderungsprotokoll
 
+## 2026-12-17 – Kauf anfragen und Ablauf in fünf Schritten
+
+- `index.html`: Button „Kauf anfragen“ und E-Mail-Betreff „Kaufanfrage: …“ wie auf coolwebtoday.org. Unter dem Preishinweis stehen die fünf Schritte Kauf anfragen, Angebot, Annahme mit Vertragsbestätigung, Termin, Rechnung; dazu der Hinweis auf AGB und Widerrufsbelehrung von coolwebtoday.org.
+- Warum: Beide Seiten beschreiben denselben Ablauf mit denselben Worten, passend zu AGB Punkt 2 und 4.
+
+## 2026-12-17 – Direktkauf vorübergehend gesperrt, unverbindliche Anfrage
+
+### Was geändert wurde
+
+- `index.html`: Alle sieben Journeys haben statt „Auf Gumroad kaufen“ den Button „Unverbindlich anfragen“ (E-Mail) und das Schild „Unverbindliche Anfrage“. Der Preishinweis sagt, dass die Mindestpreise der Orientierung dienen, der verbindliche Gesamtpreis vor einem Vertragsabschluss mitgeteilt wird und der Direktkauf vorübergehend nicht freigegeben ist. Er verweist auf AGB und Widerrufsbelehrung von coolwebtoday.org. Der vorherige Eintrag (Direktkauf über Gumroad) ist damit überholt.
+
+### Warum
+
+- Auf coolwebtoday.org hat der Betreiber am 17.12.2026 den Direktkauf gesperrt, bis Leistungsformat bei Gumroad, Vertragsrolle, Endpreis und Rücktrittsfunktion geklärt sind. digitalpath.at folgt dem, damit beide Seiten dasselbe sagen.
+- Gumroad schließt laut seiner Hilfe Dienstleistungen vor Ort und länger dauernde Dienstleistungsverträge aus (https://gumroad.com/help/article/70-can-i-sell-services). Seit 1. Oktober 2026 verlangt § 13a FAGG für online geschlossene Verbraucherverträge eine Rücktrittsfunktion „Vertrag widerrufen“; Verträge, die nur per E-Mail geschlossen werden, sind davon nicht erfasst (WKO, „Der Widerrufsbutton im Webshop“, https://www.wko.at/internetrecht/e-commerce-widerrufsbutton-webshop). Im Gumroad-Checkout kommen für Käufe aus Österreich 20 % Umsatzsteuer zum angezeigten Preis dazu.
+
+## 2026-12-17 – Journeys direkt auf Gumroad kaufen, Termin über TERMINO
+
+### Was geändert wurde
+
+- `index.html`: Alle sieben Journeys haben statt „Anfrage senden“ den Button „Auf Gumroad kaufen“ (Produktseite im Gumroad-Shop aladen.at) und das Schild „Direkt buchbar“ statt „Gumroad-Kaufbutton auf Anfrage“.
+- `index.html`, Preishinweis: Statt Anfrage, Prüfung und Kaufbutton beschreibt er den Ablauf in drei Schritten: kaufen und im Checkout freiwillig Wunschtermine und Vorhaben eintragen; Termin auf TERMINO wählen, freigegeben jeweils eine Woche im Voraus, oder einen Vorschlag schicken; Bestätigung per E-Mail.
+
+### Warum
+
+- Der Betreiber hat festgelegt, dass Journeys direkt gekauft werden und der Termin danach über TERMINO vereinbart wird. coolwebtoday.org und die Gumroad-Produktseiten beschreiben denselben Ablauf.
+
+## 2026-12-17 – Alle Journeys anfragbar, Hinweis zum Ideen-Steckbrief
+
+### Was geändert wurde
+
+- `index.html`: „Wissen zur Idee ordnen“ (105 €), „Einen klickbaren Prototyp bauen und testen“ (205 €) und „Die eigene Arbeit mitgestalten“ (155 €) stehen nicht mehr als „In Vorbereitung“ und „Noch nicht kaufbar“, sondern mit Mindestpreis pro Person, Status „Gumroad-Kaufbutton auf Anfrage“ und Button „Anfrage senden“ wie die übrigen Journeys.
+- `index.html`: Bei „Eine Idee klären“ steht, dass der Ideen-Steckbrief auf coolwebtoday.org kostenlos selbst ausgefüllt werden kann und was die Journey darüber hinaus bietet.
+
+### Warum
+
+- Die drei Journeys waren im Gumroad-Shop aladen.at und auf coolwebtoday.org bereits buchbar, hier aber als „noch nicht kaufbar“ markiert. Der Betreiber hat festgelegt, dass alle Journeys über Gumroad buchbar sind und überall die Mindestpreise von aladen.at gelten.
+- Der Ideen-Steckbrief führt kostenlos zum selben Ergebnis, das „Eine Idee klären“ verspricht. Der Hinweis macht den Unterschied sichtbar: die gemeinsame Prüfung der Annahmen und die Schärfung des ersten Schritts.
+
 ## 2026-11-16 – Hinweis „im Aufbau“
 
 ### Was geändert wurde
