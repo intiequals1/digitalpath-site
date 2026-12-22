@@ -3,7 +3,7 @@
 ## 2026-12-22 – Ablauf-Schritte „Termin“ und „Rechnung“ (KI-unterstützt, Claude)
 
 - `index.html`: „jeweils eine Woche im Voraus“ entfernt; der Schritt verweist auf die freien Termine auf TERMINO.
-- `index.html`: Die Rechnung kommt nach Abschluss der vereinbarten Gespräche und nach persönlicher Absprache, zum im Angebot vereinbarten Gesamtpreis.
+- `index.html`: Kosten entstehen nur für Beratungsgespräche mit vorher angenommenem Angebot. Die Rechnung kommt nach Abschluss der vereinbarten Gespräche und nach persönlicher Absprache, zum im Angebot vereinbarten Gesamtpreis.
 - Warum: Die Frist entsprach nicht mehr den freigegebenen Terminen. coolwebtoday.org verwendet denselben Wortlaut.
 
 ## 2026-12-22 – Link zu den freien Terminen
