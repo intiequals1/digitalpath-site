@@ -1,5 +1,10 @@
 # Änderungsprotokoll
 
+## 2026-12-22 – Ablauf-Schritt „Termin“ ohne feste Frist (KI-unterstützt, Claude)
+
+- `index.html`: „jeweils eine Woche im Voraus“ entfernt; der Schritt verweist auf die freien Termine auf TERMINO.
+- Warum: Die Frist entsprach nicht mehr den freigegebenen Terminen. coolwebtoday.org verwendet denselben Wortlaut.
+
 ## 2026-12-22 – Link zu den freien Terminen
 
 - `index.html`: Im Ablauf-Schritt „Termin“ führt der Link „Freie Termine ansehen“ zu https://www.coolwebtoday.org/termin.html. Dort stehen der aktuelle TERMINO-Link und das Formular für einen eigenen Terminvorschlag.
