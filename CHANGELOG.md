@@ -1,5 +1,10 @@
 # Änderungsprotokoll
 
+## 2026-12-22 – Link zu den freien Terminen
+
+- `index.html`: Im Ablauf-Schritt „Termin“ führt der Link „Freie Termine ansehen“ zu https://www.coolwebtoday.org/termin.html. Dort stehen der aktuelle TERMINO-Link und das Formular für einen eigenen Terminvorschlag.
+- Warum: Der TERMINO-Link ändert sich mit jeder neuen Buchungsliste. Er wird nur auf coolwebtoday.org gepflegt, digitalpath.at verlinkt auf die feste Terminseite.
+
 ## 2026-12-17 – Kauf anfragen und Ablauf in fünf Schritten
 
 - `index.html`: Button „Kauf anfragen“ und E-Mail-Betreff „Kaufanfrage: …“ wie auf coolwebtoday.org. Unter dem Preishinweis stehen die fünf Schritte Kauf anfragen, Angebot, Annahme mit Vertragsbestätigung, Termin, Rechnung; dazu der Hinweis auf AGB und Widerrufsbelehrung von coolwebtoday.org.
