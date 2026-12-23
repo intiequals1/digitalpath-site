@@ -1,0 +1,16 @@
+{
+  "_zweck": "Konfiguration der Rechts- und Mindestangaben-Prüfung (scripts/legal-check/check_site.py). Kontaktdaten stehen nur hier und im Impressum; die Prüfung meldet Abweichungen.",
+  "contactEmail": "claudiu@dangulea.at",
+  "imprintPage": "impressum.html",
+  "privacyPage": "datenschutz.html",
+  "aiDisclosure": "AI_USAGE.md",
+  "imprintMustMention": [
+    ["Medieninhaber", "Offenlegung nach § 25 Mediengesetz"],
+    ["E-Commerce-Gesetz", "ECG"],
+    ["Unternehmensgegenstand"],
+    ["Wien", "Österreich"],
+    ["KI"]
+  ],
+  "allowedExternalResourceHosts": [],
+  "ignorePaths": ["provenance/", "scripts/", ".github/"]
+}

@@ -1,0 +1,26 @@
+name: Rechts- und Mindestangaben-Check
+
+# Unterstützende Prüfung für menschliche Reviewer: Impressum, Datenschutz,
+# KI-Offenlegung, eine Kontaktquelle, keine extern geladenen Ressourcen.
+# Meldet Hinweise, blockiert keine Beiträge. Keine Rechtsberatung.
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '0 6 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  legal-check:
+    name: Rechts- und Mindestangaben-Check
+    runs-on: ubuntu-26.04
+    steps:
+      - name: Check out
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - name: Prüfen
+        run: python3 -I scripts/legal-check/check_site.py --root .

@@ -36,5 +36,6 @@ Wichtig: Die kryptografische Attestierung ist vorbereitet, aber noch nicht aktiv
 - `AI_USAGE.md`, `PROVENANCE.md` — KI-Offenlegung und Herkunftshinweise
 - `CONTRIBUTING.md`, `.github/` — öffentliche Beitragsregeln, Aufgabenformular und PR-Vorlage
 - `scripts/provenance/`, `provenance/` — Schlüssel-, Signatur- und Verifikationsablauf
+- `scripts/legal-check/`, `legal-check.json` — unterstützender Check für Impressum, Datenschutz, KI-Offenlegung und eine einzige Kontaktquelle (Hinweise, keine Rechtsberatung)
 
 Der Entwurf ist ohne Framework und Build-Schritt gehalten. Die Webfonts (DM Sans, Manrope, DM Mono) liegen seit 16.11.2026 unter `assets/fonts/` und werden über `fonts.css` von der eigenen Domain geladen; es werden keine Google-Fonts-Server kontaktiert. `impressum.html` und `datenschutz.html` enthalten die Rechtsangaben; `script.js` zeigt einen Datenschutzhinweis ohne Einwilligungsabfrage. Änderungen und Gründe stehen in `CHANGELOG.md`. Die Themenfelder und Projektnamen stammen aus der bestehenden Digitalpath-Seite. Projektstände und Funktionen werden nicht behauptet, wenn dafür noch keine freigegebene Dokumentation vorliegt. Vor einer Live-Schaltung müssen die jeweiligen Projektdetails geprüft werden.
