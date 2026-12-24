@@ -1,5 +1,11 @@
 # Änderungsprotokoll
 
+## 2026-12-24 – Virtual User AI als öffentliche Projektseite
+
+- `virtual-user-ai.html`: eigenständige Projektbeschreibung mit nachvollziehbarem Teststand, Grenzen, Quellen, semantischen/strukturierten Daten, Canonical und Social-Media-Vorschau.
+- `index.html`: bestehender DP—07-Laboreintrag verlinkt auf die Projektseite und benennt die Entwicklungsstufe. `sitemap.xml`: kanonische öffentliche URL ergänzt. `assets/og-virtual-user-ai.jpg`: lokale 1200×630 Konzeptgrafik.
+- Der Betreiber genehmigte die Veröffentlichung als Entwicklungsprojekt, nicht als Produktrelease. Keine privaten Paket-Downloads, neue Integrationen oder Kontenänderungen. KI-gestützte Erstellung in `AI_USAGE.md` dokumentiert.
+
 ## 2026-12-22 – Link zu den freien Terminen
 
 - `index.html`: Im Ablauf-Schritt „Termin“ führt der Link „Freie Termine ansehen“ zu https://www.coolwebtoday.org/termin.html. Dort stehen der aktuelle TERMINO-Link und das Formular für einen eigenen Terminvorschlag.
