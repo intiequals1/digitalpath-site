@@ -58,3 +58,8 @@ Die privaten E-Mail-Antwortvorlagen und das Verkaufsjournal wurden nicht in dies
 
 
 Am 26. Oktober 2026 änderte Manus auf Betreiberwunsch die vier Journey-Schaltflächen von „Gumroad-Kaufbutton anfragen“ zu „Anfrage senden“ und formulierte die vorausgefüllten Anfrage-E-Mails passend zum jeweiligen Journey-Ziel. Die private Sammlung der vier Freigabe-Antworten wurde ebenfalls inhaltlich auf die jeweilige Journey abgestimmt; sie wird nicht automatisch versendet und ist nicht Teil des öffentlichen Repositorys.
+
+
+## Ergänzung vom 24. Dezember 2026 · Virtual User AI
+
+ChatGPT (OpenAI) unterstützte die Projektseite `virtual-user-ai.html`, die Ergänzung des bestehenden DP—07-Laboreintrags in `index.html`, die statische Konzeptgrafik `assets/og-virtual-user-ai.jpg`, Sitemap, Quellen-/Metadaten und Prüfungen. Die Projektseite beruht auf öffentlichen Repository- und CI-Nachweisen und unterscheidet Entwicklungsstand, Runner-Tests und offene physische Geräteabnahme. Claudiu Dangulea genehmigte die öffentliche Projektseite. Es werden keine privaten Testpakete, Daten, Zugangsdaten oder kommerziellen Angebote veröffentlicht. Die Konzeptgrafik ist eine typografische Visualisierung, kein Screenshot oder Testbeleg. Keine unabhängige fachkundige oder rechtliche Zertifizierung behauptet.
