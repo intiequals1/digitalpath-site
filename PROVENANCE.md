@@ -14,6 +14,14 @@ Der Ausgangsstand wurde am **23. Oktober 2026 um 22:14:53 Uhr (Europe/Vienna, UT
 
 Nach der Aktivierung signiert ML-DSA-65 ein Manifest, das einen Commit, dessen Git-Tree, einen SHA-256-Digest der getrackten Dateipfade und Dateiinhalte, einen Zeitstempel sowie die offengelegte menschliche und KI-Unterstützung festhält. Die Attestierungsmethode ist so angelegt, dass Änderungen am erfassten Repository-Snapshot die Verifikation scheitern lassen. Die Signatur beweist den Besitz des zugehörigen privaten Schlüssels. Sie beweist nicht automatisch, welche reale Person diesen Schlüssel kontrolliert; dafür muss der öffentliche Schlüsselfingerabdruck außerhalb dieses Repositories überprüft und dauerhaft festgehalten werden.
 
+## Rechteklärung und Provenienz sind getrennt
+
+Eine ML-DSA-Signatur, sofern für einen Stand aktiviert und tatsächlich vorhanden, ordnet einen Dateistand einem Schlüssel zu; sie belegt nicht die Nutzungsrechte an enthaltenen Texten, Bildern, Code oder Daten. Quellen- und Lizenznachweise, eine konkrete Rechtefreigabe, Faktenprüfung und KI-Offenlegung sind getrennte Punkte. Vor einer geplanten Veröffentlichung ist die konkrete Rechtebasis manuell zu prüfen und nachvollziehbar zu dokumentieren: Quelle, vorgesehene Nutzung, Lizenz- oder Ausnahmegrundlage und geprüfter Inhalts-Hash. Änderungen an Inhalt, Quelle, Lizenz, KI-Dienst oder Veröffentlichungsziel erfordern eine erneute manuelle Prüfung. Dies ist eine redaktionelle Arbeitsregel; der aktuelle Workflow implementiert oder erzwingt kein automatisches Rechte-Gate.
+
+## Offene Herkunft einzelner Bilddateien
+
+Quelle, Urheberschaft und Rechtebasis von `assets/lab-banner.jpg` und `assets/og-digitalpath.jpg` sind derzeit im Repository nicht belegt. Aus den Dateien oder einer Signatur wird weder eine bestimmte Urheberschaft noch eine KI-Generierung oder Nutzungserlaubnis abgeleitet. Die Bilder bleiben unverändert; ihr Rechte- und Provenienzstatus bleibt offen, bis belastbare Belege vorliegen. Ein Copyright-Hinweis allein ist kein Rechtebeleg.
+
 Das ist manipulationsnachweisend, nicht unveränderbar. Repository-Eigentümer oder GitHub-Administratoren können Dateien, Workflows, Regeln oder das gesamte Repository weiterhin ändern oder löschen. Ein GitHub-Ruleset, das den Verifikationscheck verlangt, erschwert Änderungen durch Beitragende, kann aber vom Eigentümer geändert oder entfernt werden. Für Nachweise über eine Löschung wäre zusätzlich ein unabhängig verwahrter externer Zeitstempel oder Checkpoint nötig.
 
 ML-DSA ist ein post-quantenresistenter Signaturalgorithmus aus NIST FIPS 204. Das macht nicht automatisch GitHub, die gesamte Git-Historie oder jede andere Komponente dieser Website quantensicher. Quellen: [NIST FIPS 204](https://csrc.nist.gov/pubs/fips/204/final), [OpenSSL 3.5 ML-DSA-Dokumentation](https://docs.openssl.org/3.5/man7/EVP_SIGNATURE-ML-DSA/).
