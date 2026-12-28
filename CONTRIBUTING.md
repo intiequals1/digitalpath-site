@@ -14,7 +14,11 @@ Neben Aufgaben gibt es eine zweite Issue-Vorlage: das [dialektische Issue](https
 
 ## Mitwirken ohne GitHub-Konto
 
-Mitarbeit soll nicht an einem GitHub-Konto scheitern. Hinweise, Quellen, Einwände oder Aufgabenideen kannst du auch per E-Mail an [claudiu@dangulea.at](mailto:claudiu@dangulea.at?subject=Beitrag%20zum%20Digitalpath%20Projektlabor) senden. Mit deinem Einverständnis wird der Beitrag als öffentliches Issue übernommen, auf Wunsch mit Namensnennung, sonst ohne. Bitte nenne dabei den Projektbereich und ob du genannt werden möchtest; personenbezogene oder vertrauliche Inhalte werden nicht veröffentlicht.
+Mitarbeit soll nicht an einem GitHub-Konto scheitern. Hinweise, Quellen, Einwände oder Aufgabenideen kannst du auch per E-Mail an [claudiu@dangulea.at](mailto:claudiu@dangulea.at?subject=Beitrag%20zum%20Digitalpath%20Projektlabor) senden. Mit deinem Einverständnis wird der Beitrag als öffentliches Issue übernommen, auf Wunsch mit Namensnennung, sonst ohne. Diese Einwilligung gilt nur für die Issue-Veröffentlichung und die von dir gewählte Namensnennung; sie ist keine pauschale Rechtefreigabe für andere Veröffentlichungen, Website-/Download-Nutzung, Bearbeitungen oder die Weitergabe an KI-Dienste. Bitte nenne dabei den Projektbereich und ob du genannt werden möchtest; personenbezogene oder vertrauliche Inhalte werden nicht veröffentlicht.
+
+## Quellen, Rechte und Weiterverwendung
+
+Nenne bei deinem Beitrag Herkunft und jeweilige Lizenz oder Erlaubnis für Texte, Bilder, Code und Daten. Kennzeichne fremde Zitate und bearbeitete Inhalte. Vor einer Übernahme in die Website oder einen Download ist der konkrete Nutzungsumfang gesondert zu klären. Eine Issue- oder E-Mail-Zustimmung ersetzt diese Rechteklärung nicht. Sende keine fremden oder vertraulichen Inhalte an einen KI-Dienst, wenn die erforderlichen Rechte dafür fehlen; es besteht keine automatische Erlaubnis zur Weitergabe an einen solchen Dienst.
 
 ## Signatur und Beiträge
 

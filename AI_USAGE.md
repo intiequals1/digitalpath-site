@@ -2,9 +2,13 @@
 
 **Stand: 23. Oktober 2026.** Diese Datei beschreibt die KI-Unterstützung für dieses Repository und die derzeitige Website. Sie ist eine Transparenzinformation, keine Rechtsberatung und keine Garantie vollständiger Rechtskonformität.
 
+**Ergänzt am 28. Dezember 2026:** Manus unterstützte die lokale, unveröffentlichte Dokumentationskorrektur zu Beitragsrechten, lokaler Dokumentverarbeitung, offenen Bildnachweisen und Schriftlizenzen. Es wurden keine Bilder oder Funktionen geändert; ein automatisches Rechte-Gate wurde nicht eingerichtet, und es wird keine Rechtskonformität behauptet.
+
 ## Was mit KI-Unterstützung erstellt wurde
 
 Manus, ein KI-Assistent, unterstützte am 23. Oktober 2026 bei Konzept, Textentwurf, HTML, CSS, JavaScript, Projekt-Dokumentation, Tests sowie Provenienz- und Beitragswerkzeugen. Das zugrunde liegende Modell und eine Modellversionsnummer wurden in diesem Arbeitsablauf nicht bereitgestellt und werden deshalb nicht behauptet. Bestehende lokale Projektmedien wurden übernommen; ihre ursprüngliche Erstellungsart wird hier nicht als KI-generiert oder nicht-KI-generiert eingestuft.
+
+Für `assets/lab-banner.jpg` und `assets/og-digitalpath.jpg` sind Herkunft, Urheberschaft und Nutzungsnachweis derzeit nicht belegt. Eine KI-Erstellung, bestimmte Autorenschaft oder Lizenz wird nicht abgeleitet. Die Dateien bleiben unverändert; ihr Rechte- und Provenienzstatus ist offen, bis belastbare Belege vorliegen.
 
 Claude (Anthropic) unterstützte am 25. Oktober 2026 bei der Anpassung des Provenienz-Workflows für offene Mitarbeit (Prüfmodi `integrity`/`current`, CODEOWNERS, Beitragsweg ohne GitHub-Konto) und den zugehörigen Dokumentationstexten. Die Änderung wurde als Pull Request zur Prüfung durch den Maintainer eingereicht; Claude ist kein kryptografischer Signierer.
 
