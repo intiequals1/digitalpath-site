@@ -1,5 +1,10 @@
 # Änderungsprotokoll
 
+## 2026-12-28 – Rechnungszeitpunkt für Journeys (KI-unterstützt, ChatGPT)
+
+- `index.html`: Entsprechend der Entscheidung des Betreibers erfolgt die Rechnung für Journeys nach Abschluss der vereinbarten Gespräche zum vereinbarten Gesamtpreis. Die Zahlungsfrist von 14 Tagen ab Rechnungsdatum bleibt bestehen. Abgleich mit der Toolwerkstatt coolwebtoday.org.
+- Die in PR #25 bereits vorgeschlagene persönliche Terminabstimmung bleibt erhalten; keine Änderung an Preisen, Vertragsannahme oder Kaufmöglichkeiten.
+
 ## 2026-12-24 – Virtual User AI als öffentliche Projektseite
 
 - `virtual-user-ai.html`: eigenständige Projektbeschreibung mit nachvollziehbarem Teststand, Grenzen, Quellen, semantischen/strukturierten Daten, Canonical und Social-Media-Vorschau.
