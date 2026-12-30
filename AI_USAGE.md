@@ -63,3 +63,8 @@ Am 26. Oktober 2026 änderte Manus auf Betreiberwunsch die vier Journey-Schaltfl
 ## Ergänzung vom 24. Dezember 2026 · Virtual User AI
 
 ChatGPT (OpenAI) unterstützte die Projektseite `virtual-user-ai.html`, die Ergänzung des bestehenden DP—07-Laboreintrags in `index.html`, die statische Konzeptgrafik `assets/og-virtual-user-ai.jpg`, Sitemap, Quellen-/Metadaten und Prüfungen. Die Projektseite beruht auf öffentlichen Repository- und CI-Nachweisen und unterscheidet Entwicklungsstand, Runner-Tests und offene physische Geräteabnahme. Claudiu Dangulea genehmigte die öffentliche Projektseite. Es werden keine privaten Testpakete, Daten, Zugangsdaten oder kommerziellen Angebote veröffentlicht. Die Konzeptgrafik ist eine typografische Visualisierung, kein Screenshot oder Testbeleg. Keine unabhängige fachkundige oder rechtliche Zertifizierung behauptet.
+
+
+## Ergänzung vom 30. Dezember 2026 · Governed Coding Playbook
+
+Claude (Anthropic) unterstützte beim Laboreintrag DP—17 in `index.html`. Das verlinkte Playbook auf dangulea.at wurde in großen Teilen mit ChatGPT (OpenAI) und Claude (Anthropic) unter Leitung von Claudiu Dangulea erstellt; die vollständige menschliche Prüfung steht aus.

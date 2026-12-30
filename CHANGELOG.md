@@ -1,5 +1,12 @@
 # Änderungsprotokoll
 
+## 2026-12-30 – Verweis auf das Governed Coding Playbook (KI-unterstützt, Claude)
+
+- **Prompt:**
+  > Könntest du das governed coding playbook artefakt so wie es jetzt aussieht auf einer dafür erstellten seite - beachte das erstellte design für die neue ressourcen-seite - veröffentlichen. Evtl. Auch auf digitalpath und den beiden coolwebtoday seiten.
+- `index.html`: Laboreintrag DP—17 „Governed Coding Playbook“ mit Link auf die vollständige Fassung; Zähler angepasst.
+- Warum: Der vollständige Text steht nur auf dangulea.at, damit es eine maßgebliche Fassung gibt. KI-Einsatz, Lizenz und offener Prüfstand sind im Eintrag genannt.
+
 ## 2026-12-24 – Virtual User AI als öffentliche Projektseite
 
 - `virtual-user-ai.html`: eigenständige Projektbeschreibung mit nachvollziehbarem Teststand, Grenzen, Quellen, semantischen/strukturierten Daten, Canonical und Social-Media-Vorschau.
