@@ -66,11 +66,14 @@ def parse(path: Path) -> PageParser:
 def links_to(parser: PageParser, page: Path, root: Path, target: str) -> bool:
     for href in parser.links:
         clean = href.split("#")[0].split("?")[0]
-        if not clean or urlparse(clean).scheme:
+        parts = urlparse(clean)
+        if not clean or parts.scheme or parts.netloc:
             if clean.endswith("/" + target):
                 return True
             continue
-        if norm(page.parent / clean) == norm(root / target):
+        # Ein führendes „/“ meint die Wurzel der Website, nicht die des Dateisystems.
+        linked = root / clean.lstrip("/") if clean.startswith("/") else page.parent / clean
+        if norm(linked) == norm(root / target):
             return True
     return False
 
