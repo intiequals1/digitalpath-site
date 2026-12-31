@@ -1,5 +1,12 @@
 # Änderungsprotokoll
 
+## 2026-12-31 – Kürzerer Seitenfuß (KI-unterstützt, Claude)
+
+- **Prompt:**
+  > bei dieser seite -  fehlt das menü. Weiters ist der foot aller seiten überladen. https://ai.dangulea.at/ und obsidian.dangulea.at sind nicht gut eingebaut und nicht überall verlinkt, wo sie es sein sollten und die menüs fehlen.
+- `index.html`, `impressum.html`, `datenschutz.html`, `demonstrator/index.html`, `styles.css`: Der Seitenfuß enthält nur noch Kontakt, die beiden anderen Websites, Impressum, Datenschutz und die KI-Offenlegung; die Schrift ist größer und dunkler.
+- Warum: Der Seitenfuß war überladen. Die Angaben zu Manus und zur Projektverantwortung stehen weiterhin in `AI_USAGE.md`, die Herkunftsnachweise in `PROVENANCE.md`.
+
 ## 2026-12-30 – Verweis auf das Governed Coding Playbook (KI-unterstützt, Claude)
 
 - **Prompt:**

@@ -22,3 +22,4 @@
 
 /* Hinweis zum Entwicklungsstand */
 .site-notice{border-bottom:1px solid var(--line);background:var(--paper-deep);color:var(--muted);font-size:12px;line-height:1.6;padding:9px max(6vw,24px)}.site-notice p{max-width:var(--page);margin:0 auto}.site-notice strong{color:var(--ink)}
+.site-footer .footer-links{font-size:12px;flex-wrap:wrap}.site-footer small{font-size:11px;color:#637069}.site-footer small a{text-decoration:underline}@media(min-width:1001px){.site-footer .footer-links{grid-column:2/-1;justify-self:end}}
